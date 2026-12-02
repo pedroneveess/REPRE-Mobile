@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import Field from '../ui/Field';
-import AppText from '../ui/AppText';
-import SegmentedControl from '../ui/SegmentedControl';
+import PrioritySelector from './PrioritySelector';
 import Button from '../ui/Button';
 import type { Task, Priority } from '../../types/models';
 import { isDate } from '../../data/validation';
@@ -57,12 +56,7 @@ export default function TaskForm({ task, onSave }: Props) {
             : undefined
         }
       />
-      <AppText variant="bodyBold">Prioridade</AppText>
-      <SegmentedControl
-        options={['Baixa', 'Média', 'Alta']}
-        value={priority}
-        onChange={(value) => setPriority(value as Priority)}
-      />
+      <PrioritySelector value={priority} onChange={setPriority} />
       <Button
         label={task ? 'Salvar alterações' : 'Criar tarefa'}
         onPress={save}

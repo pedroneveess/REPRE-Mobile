@@ -36,6 +36,7 @@ export default function NoticesScreen() {
     >
       <ScrollView
         horizontal
+        style={styles.filterScroll}
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.filters}
       >
@@ -88,6 +89,7 @@ export default function NoticesScreen() {
   );
 }
 const styles = StyleSheet.create({
+  filterScroll: { flexGrow: sizes.hidden, flexShrink: sizes.hidden },
   filters: {
     gap: spacing.sm,
     alignItems: 'flex-start',

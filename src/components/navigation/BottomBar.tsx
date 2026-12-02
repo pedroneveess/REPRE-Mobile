@@ -1,6 +1,6 @@
 import { Feather } from '@expo/vector-icons';
 import { router, type Href } from 'expo-router';
-import { View, Pressable, StyleSheet } from 'react-native';
+import { View, Pressable, StyleSheet, useWindowDimensions } from 'react-native';
 import AppText from '../ui/AppText';
 import { colors, sizes, spacing } from '../../theme';
 
@@ -16,12 +16,14 @@ const tabs: {
   { label: 'Mais', path: '/more', icon: 'more-horizontal' },
 ];
 export default function BottomBar({ active }: { active: string }) {
+  const { width } = useWindowDimensions();
   return (
     <View style={styles.bar}>
       {tabs.map((tab) => (
         <Pressable
           key={tab.label}
           accessibilityRole="tab"
+          accessibilityLabel={tab.label}
           accessibilityState={{ selected: active === tab.label }}
           onPress={() => router.replace(tab.path)}
           style={styles.tab}
@@ -32,7 +34,7 @@ export default function BottomBar({ active }: { active: string }) {
             color={active === tab.label ? colors.primaryDark : colors.muted}
           />
           <AppText
-            variant="caption"
+            variant={width < sizes.compactWidth ? 'compactCaption' : 'caption'}
             tone={active === tab.label ? 'primaryDark' : 'muted'}
             numberOfLines={1}
           >

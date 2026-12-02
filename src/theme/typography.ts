@@ -15,4 +15,5 @@ export const typography = {
   bodyBold: { fontFamily: fonts.bold, fontSize: 14, lineHeight: 19.6 },
   small: { fontFamily: fonts.medium, fontSize: 13, lineHeight: 18.2 },
   caption: { fontFamily: fonts.bold, fontSize: 12, lineHeight: 16.8 },
+  compactCaption: { fontFamily: fonts.bold, fontSize: 10, lineHeight: 14 },
 } as const;

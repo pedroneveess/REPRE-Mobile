@@ -49,7 +49,7 @@ const styles = StyleSheet.create({
     borderWidth: sizes.border,
     borderRadius: sizes.radii.medium,
     paddingHorizontal: spacing.md,
-    paddingVertical: spacing.md,
+    paddingVertical: spacing.sm,
   },
   multiline: { minHeight: sizes.multiline, textAlignVertical: 'top' },
   focused: { borderColor: colors.primary },

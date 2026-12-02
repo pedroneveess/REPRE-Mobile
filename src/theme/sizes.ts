@@ -22,6 +22,7 @@ export const sizes = {
   calendarDot: 4,
   boardColumn: 286,
   maxWidth: 600,
+  compactWidth: 360,
   formMaxWidth: 400,
   sheetMaxHeight: '90%' as const,
   full: '100%' as const,

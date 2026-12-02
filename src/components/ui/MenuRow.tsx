@@ -18,7 +18,12 @@ export default function MenuRow({
   danger,
 }: Props) {
   return (
-    <Pressable accessibilityRole="button" onPress={onPress} style={styles.row}>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      onPress={onPress}
+      style={styles.row}
+    >
       {icon && (
         <Feather
           name={icon}

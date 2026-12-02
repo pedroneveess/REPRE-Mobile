@@ -10,7 +10,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import AppText from './AppText';
 import IconButton from './IconButton';
-import { colors, sizes, spacing } from '../../theme';
+import { colors, sizes, spacing, typography } from '../../theme';
 
 type Props = {
   visible: boolean;
@@ -40,7 +40,9 @@ export default function Sheet({ visible, title, onClose, children }: Props) {
           <View style={styles.handle} />
           <View style={styles.heading}>
             <AppText variant="highlight">{title}</AppText>
-            <IconButton icon="x" label="Fechar" onPress={onClose} />
+            <View style={styles.close}>
+              <IconButton icon="x" label="Fechar" onPress={onClose} />
+            </View>
           </View>
           <ScrollView
             keyboardShouldPersistTaps="handled"
@@ -79,9 +81,11 @@ const styles = StyleSheet.create({
   heading: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
+    justifyContent: 'center',
     paddingHorizontal: spacing.lg,
-    marginTop: spacing.sm,
+    marginTop: spacing.lg,
+    minHeight: typography.highlight.lineHeight,
   },
+  close: { position: 'absolute', right: spacing.lg },
   content: { gap: spacing.lg, padding: spacing.lg, paddingBottom: spacing.xxl },
 });
