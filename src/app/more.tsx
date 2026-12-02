@@ -1,4 +1,4 @@
-import MoreScreen from '../src/screens/account/MoreScreen';
+import MoreScreen from '../screens/account/MoreScreen';
 export default function Route() {
   return <MoreScreen />;
 }

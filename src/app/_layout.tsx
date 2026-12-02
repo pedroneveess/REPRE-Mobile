@@ -2,16 +2,16 @@ import { Stack } from 'expo-router';
 import { useFonts } from 'expo-font';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import AppText from '../src/components/ui/AppText';
-import { colors } from '../src/theme';
+import AppText from '../components/ui/AppText';
+import { colors } from '../theme';
 
-export { default as ErrorBoundary } from '../src/screens/states/RouteErrorScreen';
+export { default as ErrorBoundary } from '../screens/states/RouteErrorScreen';
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
-    FigtreeMedium: require('../assets/fonts/Figtree-Medium.ttf'),
-    FigtreeBold: require('../assets/fonts/Figtree-Bold.ttf'),
-    FigtreeExtraBold: require('../assets/fonts/Figtree-ExtraBold.ttf'),
+    FigtreeMedium: require('../../assets/fonts/Figtree-Medium.ttf'),
+    FigtreeBold: require('../../assets/fonts/Figtree-Bold.ttf'),
+    FigtreeExtraBold: require('../../assets/fonts/Figtree-ExtraBold.ttf'),
   });
   if (error)
     return (
