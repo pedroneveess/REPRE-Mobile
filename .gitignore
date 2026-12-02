@@ -10,7 +10,7 @@ android/
 ios/
 expo-env.d.ts
 .qa/
-assets
+assets/
 AGENTS.md 
 LICENSE
-.claudeS
+.claude/
