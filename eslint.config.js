@@ -11,7 +11,7 @@ module.exports = defineConfig([
     files: ['**/*.tsx'],
     plugins: { 'react-native': native },
     rules: {
-      'react-native/no-raw-text': 'error',
+      'react-native/no-raw-text': ['error', { skip: ['AppText'] }],
       'react-native/no-inline-styles': 'error',
       'react-native/no-color-literals': 'error',
     },
