@@ -1,0 +1,9 @@
+node_modules
+.expo
+dist
+.qa
+package-lock.json
+expo-env.d.ts
+AGENTS.md
+LICENSE
+.claude
