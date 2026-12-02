@@ -5,6 +5,8 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import AppText from '../src/components/ui/AppText';
 import { colors } from '../src/theme';
 
+export { default as ErrorBoundary } from '../src/screens/states/RouteErrorScreen';
+
 export default function RootLayout() {
   const [loaded, error] = useFonts({
     FigtreeMedium: require('../assets/fonts/Figtree-Medium.ttf'),
