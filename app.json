@@ -1,0 +1,1 @@
+{"expo":{"name":"REPRE - Mobile","slug":"repre-mobile","scheme":"repre","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","plugins":["expo-router","expo-font"],"ios":{"supportsTablet":true},"android":{"package":"br.com.repre.mobile"},"web":{"bundler":"metro","output":"single"}}}
